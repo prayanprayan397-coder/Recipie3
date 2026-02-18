@@ -1,0 +1,22 @@
+.hidden {
+    display: none;
+}
+
+.steps-container,
+.ingredients-container {
+    margin-top: 1rem;
+}
+
+.steps-container ul {
+    padding-left: 20px;
+}
+
+.step-level-1 {
+    margin-left: 15px;
+    list-style-type: circle;
+}
+
+.step-level-2 {
+    margin-left: 25px;
+    list-style-type: square;
+}
